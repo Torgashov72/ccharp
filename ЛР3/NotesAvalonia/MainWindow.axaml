@@ -1,0 +1,37 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:core="clr-namespace:PilotNotes.Core;assembly=PilotNotes.Core"
+        x:Class="NotesAvalonia.MainWindow"
+        x:DataType="core:NotesViewModel"
+        Title="Заметки пилота" Width="800" Height="600">
+    <DockPanel Margin="16">
+        <StackPanel DockPanel.Dock="Top" Spacing="8">
+            <TextBox Text="{Binding Draft, Mode=TwoWay}" PlaceholderText="Новая заметка"/>
+            <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
+                <TextBox Text="{Binding Query, Mode=TwoWay}" PlaceholderText="Поиск"/>
+                <Button Grid.Column="1" Content="Найти" Command="{Binding SearchCommand}"/>
+                <Button Grid.Column="2" Content="Сброс" Command="{Binding ResetSearchCommand}"/>
+            </Grid>
+            <Grid ColumnDefinitions="*,*,*" ColumnSpacing="8">
+                <Button Content="Добавить" Command="{Binding AddCommand}"/>
+                <Button Grid.Column="1" Content="Удалить" Command="{Binding DeleteCommand}"/>
+                <Button Grid.Column="2" Content="Очистить" Command="{Binding ResetSearchCommand}"/>
+            </Grid>
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="8">
+                <Button Content="Сохранить" Command="{Binding SaveCommand}"/>
+                <Button Grid.Column="1" Content="Загрузить" Command="{Binding LoadCommand}"/>
+            </Grid>
+            <TextBlock Text="{Binding CountText}"/>
+            <TextBlock Text="{Binding Status}"/>
+        </StackPanel>
+        <ListBox ItemsSource="{Binding VisibleNotes}"
+                 SelectedItem="{Binding SelectedNote, Mode=TwoWay}"
+                 Margin="0,8,0,0">
+            <ListBox.ItemTemplate>
+                <DataTemplate x:DataType="core:Note">
+                    <TextBlock Text="{Binding Text}" Margin="4"/>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+    </DockPanel>
+</Window>

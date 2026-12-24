@@ -1,0 +1,44 @@
+[
+  {
+    "Id": 1,
+    "Driver": "Анна",
+    "Car": "Street",
+    "Track": "Учебный овал",
+    "LapSeconds": 90
+  },
+  {
+    "Id": 2,
+    "Driver": "Борис",
+    "Car": "Sport",
+    "Track": "Городское кольцо",
+    "LapSeconds": 120
+  },
+  {
+    "Id": 3,
+    "Driver": "Анна",
+    "Car": "Prototype",
+    "Track": "Спринт",
+    "LapSeconds": 73
+  },
+  {
+    "Id": 4,
+    "Driver": "Владимир",
+    "Car": "Street",
+    "Track": "Городское кольцо",
+    "LapSeconds": 110
+  },
+  {
+    "Id": 5,
+    "Driver": "Дмитрий",
+    "Car": "Sport",
+    "Track": "Учебный овал",
+    "LapSeconds": 85
+  },
+  {
+    "Id": 6,
+    "Driver": "Елена",
+    "Car": "Prototype",
+    "Track": "Спринт",
+    "LapSeconds": 70
+  }
+]

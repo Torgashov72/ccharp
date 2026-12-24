@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfRaceResult xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <RaceResult>
+    <Id>1</Id>
+    <Driver>Анна</Driver>
+    <Car>Street</Car>
+    <Track>Учебный овал</Track>
+    <LapSeconds>90</LapSeconds>
+  </RaceResult>
+  <RaceResult>
+    <Id>2</Id>
+    <Driver>Борис</Driver>
+    <Car>Sport</Car>
+    <Track>Городское кольцо</Track>
+    <LapSeconds>120</LapSeconds>
+  </RaceResult>
+  <RaceResult>
+    <Id>3</Id>
+    <Driver>Анна</Driver>
+    <Car>Prototype</Car>
+    <Track>Спринт</Track>
+    <LapSeconds>73</LapSeconds>
+  </RaceResult>
+  <RaceResult>
+    <Id>4</Id>
+    <Driver>Владимир</Driver>
+    <Car>Street</Car>
+    <Track>Городское кольцо</Track>
+    <LapSeconds>110</LapSeconds>
+  </RaceResult>
+  <RaceResult>
+    <Id>5</Id>
+    <Driver>Дмитрий</Driver>
+    <Car>Sport</Car>
+    <Track>Учебный овал</Track>
+    <LapSeconds>85</LapSeconds>
+  </RaceResult>
+  <RaceResult>
+    <Id>6</Id>
+    <Driver>Елена</Driver>
+    <Car>Prototype</Car>
+    <Track>Спринт</Track>
+    <LapSeconds>70</LapSeconds>
+  </RaceResult>
+</ArrayOfRaceResult>
